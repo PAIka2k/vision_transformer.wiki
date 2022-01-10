@@ -18,7 +18,7 @@ In computer vision, however, convolutional architectures remain dominant. Inspir
 > 그러나 컴퓨터 비전파트에서는 여전히 CNN 구조가 지배적이다. 자연어 처리에서의 성공에서 영감을 받아 self-attention을 CNN 구조와 결합하거나 convolution 전체를 교체하려는 많은 연구들이 있었다.
 
 The latter models, while theoretically efficient, have not yet been scaled effectively on modern hardware accelerators due to the use of specialized attention patterns.
-> 후자의 경우 이론적으로는 효율적이지만, specialized attention pattern들을 사용해 현대의 하드웨어에 효율적으로 적용되지 않는다.
+> 후자의 경우 이론적으로는 효율적이지만, specialized attention pattern들을 사용하기 때문에 현대의 하드웨어에 효율적으로 적용되지 않는다.
 
 Therefore, in large-scale image recognition, classic ResNet-like architectures are still state of the art.
 > 위와 같은 이유로, 큰 크기의 이미지 인식에서 여전히 ResNet 기반의 구조들이 SOTA를 기록하고 있다.
