@@ -15,7 +15,7 @@ With the models and datasets growing, there is still no sign of saturating perfo
 > 모델과 데이터셋이 점점 커지더라도, 성능은 여전히 좋다.
 ---
 In computer vision, however, convolutional architectures remain dominant. Inspired by NLP successes, multiple works try combining CNN-like architectures with self-attention, some replacing the convolutions entirely.
-> 그러나 컴퓨터 비전파트에서는 여전히 CNN 구조가 지배적이다. 자연어 처리에서의 성공에서 영감을 받으 self-attention을 CNN 구조와 결합하거나 convolution 전체를 교체하려는 많은 연구들이 있었다.
+> 그러나 컴퓨터 비전파트에서는 여전히 CNN 구조가 지배적이다. 자연어 처리에서의 성공에서 영감을 받아 self-attention을 CNN 구조와 결합하거나 convolution 전체를 교체하려는 많은 연구들이 있었다.
 
 The latter models, while theoretically efficient, have not yet been scaled effectively on modern hardware accelerators due to the use of specialized attention patterns.
 > 후자의 경우 이론적으로는 효율적이지만, specialized attention pattern들을 사용해 현대의 하드웨어에 효율적으로 적용되지 않는다.
